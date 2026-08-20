@@ -16,4 +16,3 @@ AWS Cloud Architecture Study Site
 - Img/aws-architecture.svg
 
 포인트 색상: #FF8C00
-원문: https://wikidocs.net/book/16914
