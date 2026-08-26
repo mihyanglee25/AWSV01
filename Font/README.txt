@@ -1,2 +1,1 @@
-이 프로젝트는 배포 편의성과 라이선스 문제를 줄이기 위해 시스템 글꼴을 사용합니다.
-style.css의 font-family에서 필요에 따라 웹폰트를 연결할 수 있습니다.
+웹폰트를 추가하려면 이 폴더에 .woff2 파일을 배치하고 CSS의 @font-face src를 수정하면 됩니다. 현재는 시스템의 Pretendard/Noto Sans KR을 우선 사용합니다.
